@@ -8,3 +8,4 @@ Welcome to the rest-specification wiki!
 <h1>TEST</h1>
 
 [+ addition 1 +]
+RGB(0,255,0)
