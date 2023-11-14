@@ -3,3 +3,5 @@ Welcome to the rest-specification wiki!
 | ---------|----------|
 | Content 1| <span style="background:'green'">Content 2</span> |
 | Content 3| Content 4 |
+
+<span style="background:'green'">Content 2</span>
