@@ -6,3 +6,8 @@ Welcome to the rest-specification wiki!
 
 <span style="background:'green'">Content 2</span>
 <h1>TEST</h1>
+
+- {+ addition 1 +}
+- [+ addition 2 +]
+- {- deletion 3 -}
+- [- deletion 4 -]
