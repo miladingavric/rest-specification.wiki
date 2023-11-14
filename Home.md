@@ -8,6 +8,3 @@ Welcome to the rest-specification wiki!
 <h1>TEST</h1>
 
 - {+ addition 1 +}
-- [+ addition 2 +]
-- {- deletion 3 -}
-- [- deletion 4 -]
