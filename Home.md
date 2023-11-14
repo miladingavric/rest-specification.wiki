@@ -7,5 +7,6 @@ Welcome to the rest-specification wiki!
 <span style="background:'green'">Content 2</span>
 <h1>TEST</h1>
 
-[+ addition 1 +]
-RGB(0,255,0)
+`[+ addition 1 +]`
+`#F00`
+`RGB(0,255,0)`
